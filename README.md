@@ -6,6 +6,9 @@ at [**HydroNova.tech**](https://hydronova.tech/) — Treviso, Italy
 I work where water, climate and geospatial technology meet: turning satellite
 data, climate records and hydrological models into maps, tools and decisions.
 
+🌐 **Portfolio: [hundesasiraj.com](https://hundesasiraj.com)**: projects, tools and live demos, including
+[Assay](https://hundesasiraj.com/projects/assay/), a free web app that checks climate data before you use it.
+
 ### What I work on
 
 - 🛰️ **Remote sensing** — satellite imagery analysis for water and land resources
@@ -36,6 +39,7 @@ GeoPackages or CSV. Developed with Marta Fikadu Shikur.
 ### Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hundesa%20Siraj%20Mohammed-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ing-hundesa-siraj-mohammed-69a12219a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hundesasiraj.com-B81D42)](https://hundesasiraj.com)
 [![HydroNova.tech](https://img.shields.io/badge/Web-hydronova.tech-1565C0)](https://hydronova.tech/)
 
 - ✉️ h.siraj@hydronova.tech (work)
